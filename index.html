@@ -67,9 +67,10 @@ nav{transition:box-shadow .3s,padding .3s;position:sticky;top:0;z-index:20;backg
 .links a{text-decoration:none;padding:10px 0}.links a:hover{color:var(--wine)}
 nav.sc{box-shadow:0 6px 20px rgba(60,40,30,.1);padding-block:8px}.cartbtn.b{animation:bump .45s}.cartbtn{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:8px;min-height:52px;padding:10px 26px;border:3px solid var(--paper);border-radius:40px;background:var(--wine);color:var(--cream);font-weight:700;font-size:16px;box-shadow:0 10px 26px rgba(70,25,30,.35)}.cartbtn:hover{background:var(--wine2)}
 .cnt{background:var(--must);color:var(--wine2);border-radius:20px;min-width:24px;padding:1px 8px;font-size:14px}
+.totop{position:fixed;right:22px;bottom:88px;z-index:30;width:48px;height:48px;border-radius:50%;border:2px solid var(--paper);background:var(--must);color:var(--wine2);display:grid;place-items:center;box-shadow:0 8px 20px rgba(70,25,30,.25);opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .3s,transform .3s}.totop.on{opacity:1;transform:none;pointer-events:auto}.totop:hover{background:#d9a733}
 .wafab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(20,90,50,.35);transition:transform .25s}.wafab:hover{transform:scale(1.08)}.wafab svg{width:30px;height:30px}
 body{padding-bottom:84px}
-@media(max-width:760px){.links{display:none}}@media(max-width:420px){.cartbtn{padding-inline:18px;font-size:15px}.wafab{width:52px;height:52px;right:12px}}
+@media(max-width:760px){.links{display:none}}@media(max-width:420px){.cartbtn{padding-inline:18px;font-size:15px}.wafab{width:52px;height:52px;right:12px}.totop{right:14px;bottom:80px;width:44px;height:44px}}
 </style>
 <nav>
   <a class="logo" href="#inicio">BELLO ABRIL<br>TEXTILES</a>
@@ -350,6 +351,7 @@ footer p{margin:6px 0;font-size:14px;opacity:.85}
 </div>
 <div class="toast" id="toast" role="status"></div>
 <button class="cartbtn" id="openCart" aria-label="Abrir pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.5 12h-11z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ver pedido <b id="count" class="cnt">0</b></button>
+<button class="totop" id="toTop" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <a class="wafab" href="https://wa.me/5493425114151?text=%C2%A1Hola%20Juli!%20Quiero%20consultar%20por%20Bello%20Abril" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 <script>
@@ -467,8 +469,8 @@ if(!R&&"IntersectionObserver" in window){
  targets.forEach(t=>{const sib=[...t.parentElement.children].indexOf(t);t.style.setProperty("--d",(Math.min(sib,5)*.09)+"s");t.classList.add("rv");io.observe(t)});
 }
 // nav + parallax
-const nav=document.querySelector("nav"),px=[...document.querySelectorAll(".deco,.px")];let tk=false;
-function onS(){const y=scrollY;nav.classList.toggle("sc",y>20);if(!R)px.forEach((el,k)=>{const f=el.classList.contains("deco")?.08:.05*(k%3+1);el.style.translate=`0 ${(-y*f).toFixed(1)}px`});tk=false}
+const tt=document.getElementById("toTop");tt.addEventListener("click",()=>scrollTo({top:0,behavior:R?"auto":"smooth"}));const nav=document.querySelector("nav"),px=[...document.querySelectorAll(".deco,.px")];let tk=false;
+function onS(){const y=scrollY;nav.classList.toggle("sc",y>20);tt.classList.toggle("on",y>700);if(!R)px.forEach((el,k)=>{const f=el.classList.contains("deco")?.08:.05*(k%3+1);el.style.translate=`0 ${(-y*f).toFixed(1)}px`});tk=false}
 addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
 // golpecito al carrito
 const cb=document.getElementById("openCart"),cn=document.getElementById("count");let last=cn.textContent;

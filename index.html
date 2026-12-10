@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bello Abril · Textiles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: dulce, juguetona, artesanal — "objetos para una casa más alegre"
+   IDEA: un estudio de cerámica/tela: paneles de color con borde festoneado, tarjetas en arco, flores planas
+   PICTURE: panel vino con la mesa puesta en un arco y flores ilustradas
+   COLOUR+TYPE: salvia de fondo, crema, vino, terracota, mostaza, rosa · Fraunces + Nunito + Caveat
+   LAYOUT: hoja crema sobre fondo verde; hero, 4 arcos, favoritas, catálogo, gift card, Juli, footer festoneado */
+:root{color-scheme:light;--g:#a7b791;--g2:#8fa27a;--cream:#f8efdd;--paper:#fdf7ea;--wine:#7b2d3b;--wine2:#5f1f2c;--terra:#d9735e;--must:#e6b84c;--pink:#f1c6c2;--sand:#efdcc0;--leaf:#3f6b3a;--ink:#3b2a26;--muted:#7a6a60}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;color:var(--wine);text-wrap:balance;margin:0}
+button{font:inherit;cursor:pointer}a{color:inherit}:focus-visible{outline:3px solid var(--must);outline-offset:2px}
+.sheet-page{max-width:1180px;margin:clamp(0px,3vw,40px) auto;background:var(--paper);border-radius:clamp(0px,2vw,26px);overflow:hidden;box-shadow:0 24px 60px rgba(40,60,30,.25)}
+.pad{padding:clamp(28px,4vw,60px) clamp(16px,4vw,48px)}
+.btn{transition:background .25s,transform .25s;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 26px;border:0;border-radius:30px;background:var(--wine);color:var(--cream);font-weight:700;text-decoration:none}
+.btn:hover{background:var(--wine2);transform:translateY(-2px)}.btn.y{background:var(--must);color:var(--wine2)}.btn.y:hover{background:#d9a733}
+.btn.o{background:transparent;border:2px solid var(--wine);color:var(--wine)}
+.sq{display:block;width:70px;height:10px;margin:12px auto}
+.scal{position:relative}.scal::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:16px;background:radial-gradient(circle at 15px 0,var(--sc) 15px,transparent 15.5px) 0 0/30px 16px repeat-x}
+html{scroll-behavior:smooth}
+.rv{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}.rv.in{opacity:1;transform:none}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes bump{40%{transform:translateX(-50%) scale(1.18)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+.swy{transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}
+.spn{animation:spin 18s linear infinite}
+.bob{animation:bob 6s ease-in-out infinite}
+.px{will-change:transform}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="daisy" viewBox="0 0 100 100"><g fill="#fffaf0"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="78" rx="11" ry="20"/><ellipse cx="22" cy="50" rx="20" ry="11"/><ellipse cx="78" cy="50" rx="20" ry="11"/><ellipse cx="30" cy="30" rx="11" ry="20" transform="rotate(-45 30 30)"/><ellipse cx="70" cy="70" rx="11" ry="20" transform="rotate(-45 70 70)"/><ellipse cx="70" cy="30" rx="11" ry="20" transform="rotate(45 70 30)"/><ellipse cx="30" cy="70" rx="11" ry="20" transform="rotate(45 30 70)"/></g><circle cx="50" cy="50" r="12" fill="#e6b84c"/></symbol>
+ <symbol id="bloom" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="24" r="20"/><circle cx="75" cy="42" r="20"/><circle cx="66" cy="72" r="20"/><circle cx="34" cy="72" r="20"/><circle cx="25" cy="42" r="20"/></g><circle cx="50" cy="52" r="12" fill="#e6b84c"/></symbol>
+ <symbol id="tulip" viewBox="0 0 60 140"><path d="M30 60 C30 90 30 110 30 138" stroke="#3f6b3a" stroke-width="4" fill="none"/><path d="M30 110 C10 100 4 80 6 64 C22 74 30 90 30 110Z" fill="#4d7a45"/><path d="M30 120 C50 110 56 92 54 78 C40 88 30 100 30 120Z" fill="#5d8a52"/><path d="M14 30 C14 50 22 62 30 62 C38 62 46 50 46 30 L40 40 L36 22 L30 36 L24 22 L20 40Z" fill="#c8413f"/></symbol>
+ <symbol id="leaf" viewBox="0 0 120 160"><path d="M60 158 C60 100 70 60 100 10" stroke="#3f6b3a" stroke-width="4" fill="none"/><path d="M66 100 C30 96 10 70 14 44 C44 52 62 70 66 100Z" fill="#4d7a45"/><path d="M76 66 C104 58 116 36 112 14 C90 22 78 40 76 66Z" fill="#5d8a52"/></symbol>
+ <symbol id="squig" viewBox="0 0 70 10"><path d="M2 6c6-6 9 4 15 0s9-6 15 0 9 4 15 0 9-6 15 0 6 2 6 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+</svg>
+
+<style>
+.deco{position:fixed;pointer-events:none;z-index:0}
+.sheet-page{position:relative;z-index:1}
+@media(max-width:1300px){.deco{display:none}}
+</style>
+<svg class="deco spn" style="left:2vw;top:8vh;width:90px;color:var(--terra)" aria-hidden="true" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+<svg class="deco swy" style="left:1vw;bottom:6vh;width:110px;height:150px" aria-hidden="true"><use href="#leaf"/></svg>
+<svg class="deco spn" style="right:2vw;top:30vh;width:80px;color:var(--terra)" aria-hidden="true" viewBox="0 0 100 100"><use href="#bloom"/></svg>
+<svg class="deco bob" style="right:3vw;bottom:10vh;width:70px" aria-hidden="true" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+
+<div class="sheet-page">
+<style>
+nav{transition:box-shadow .3s,padding .3s;position:sticky;top:0;z-index:20;background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(16px,4vw,48px);border-bottom:1px solid var(--sand)}
+.logo{text-decoration:none;font-family:Fraunces,serif;font-weight:700;letter-spacing:.22em;font-size:13px;line-height:1.25;color:var(--wine)}
+.links{display:flex;gap:clamp(12px,3vw,34px);font-size:14px;font-weight:600}
+.links a{text-decoration:none;padding:10px 0}.links a:hover{color:var(--wine)}
+nav.sc{box-shadow:0 6px 20px rgba(60,40,30,.1);padding-block:8px}.cartbtn.b{animation:bump .45s}.cartbtn{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:8px;min-height:52px;padding:10px 26px;border:3px solid var(--paper);border-radius:40px;background:var(--wine);color:var(--cream);font-weight:700;font-size:16px;box-shadow:0 10px 26px rgba(70,25,30,.35)}.cartbtn:hover{background:var(--wine2)}
+.cnt{background:var(--must);color:var(--wine2);border-radius:20px;min-width:24px;padding:1px 8px;font-size:14px}
+.wafab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(20,90,50,.35);transition:transform .25s}.wafab:hover{transform:scale(1.08)}.wafab svg{width:30px;height:30px}
+body{padding-bottom:84px}
+@media(max-width:760px){.links{display:none}}@media(max-width:420px){.cartbtn{padding-inline:18px;font-size:15px}.wafab{width:52px;height:52px;right:12px}}
+</style>
+<nav>
+  <a class="logo" href="#inicio">BELLO ABRIL<br>TEXTILES</a>
+  <div class="links"><a href="#lineas">Líneas</a><a href="#telas">Telas</a><a href="#regalos">Regalos</a><a href="#instagram">Instagram</a><a href="#juli">Nosotras</a><a href="#contacto">Contacto</a></div>
+  
+</nav>
+
+<style>
+.hero{--sc:var(--wine);margin:14px;border-radius:26px 26px 0 0;background:var(--wine);color:var(--cream);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,.6fr);align-items:center;gap:20px;padding:clamp(30px,4vw,56px) clamp(18px,4vw,50px) clamp(36px,4vw,60px);margin-bottom:30px}
+.arch{border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--pink);aspect-ratio:3/4}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}a:hover .arch img,.ph2:hover .arch img{transform:scale(1.07)}
+.hero .arch{max-width:260px;justify-self:center;width:100%;border:6px solid var(--pink)}
+.hero h1{color:var(--cream);font-size:clamp(40px,5.6vw,66px);text-align:center}
+.hero p{text-align:center;margin:14px auto 22px;max-width:36ch;opacity:.9}
+.hero .c{text-align:center}.hero .c>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.hero .c>:nth-child(2){animation-delay:.15s}.hero .c>:nth-child(3){animation-delay:.3s}.hero>.arch{animation:up 1s .1s both,bob 7s 1.2s ease-in-out infinite}
+.hero .side{position:relative;height:100%;min-height:200px}
+.hero .side svg{position:absolute}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .side{display:none}.hero .arch{max-width:200px}}
+</style>
+<header class="hero scal" id="inicio">
+  <div class="arch"><img src="img/foto-mantel.jpg" alt="Mesa con mantel celeste de Bello Abril"></div>
+  <div class="c">
+    <h1>La alegría de una mesa linda</h1>
+    <p>Textiles de mesa y hogar hechos a mano, por encargue y a tu medida.</p>
+    <a class="btn y" href="#telas">Ver las telas</a>
+  </div>
+  <div class="side" aria-hidden="true">
+    <svg class="spn" style="right:10%;top:0;width:70px;height:70px" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+    <svg class="swy" style="left:0;top:30%;width:60px;height:140px" viewBox="0 0 60 140"><use href="#tulip"/></svg>
+    <svg class="swy" style="right:0;bottom:0;width:110px;height:150px" viewBox="0 0 120 160"><use href="#leaf"/></svg>
+    <svg class="spn" style="left:40%;bottom:10%;width:46px;height:46px" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+  </div>
+</header>
+
+<style>
+.intro{text-align:center;position:relative}
+.intro h2{font-size:clamp(34px,4.4vw,48px)}
+.intro .lead{margin:0 0 30px;color:var(--muted)}
+.intro .fl{position:absolute;top:10px}
+.arches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);text-align:center}
+.arches a{text-decoration:none}
+.arches .arch{aspect-ratio:4/5;padding:0}
+.arches h3{font-size:20px;margin:12px 0 2px}
+.arches small{color:var(--muted)}
+@media(max-width:760px){.arches{grid-template-columns:repeat(2,minmax(0,1fr))}.intro .fl{display:none}}
+</style>
+<section class="pad intro" id="lineas">
+  <svg class="swy px fl" style="left:3%;width:90px;height:130px" aria-hidden="true" viewBox="0 0 120 160"><use href="#leaf"/></svg>
+  <svg class="px fl" style="left:9%;top:0;width:52px;height:52px;color:var(--terra)" aria-hidden="true" viewBox="0 0 100 100"><use href="#bloom"/></svg>
+  <svg class="px fl" style="right:5%;width:60px;height:60px;color:var(--must)" aria-hidden="true" viewBox="0 0 100 100"><use href="#bloom"/></svg>
+  <svg class="swy px fl" style="right:2%;top:60px;width:80px;height:110px" aria-hidden="true" viewBox="0 0 120 160"><use href="#leaf"/></svg>
+  <h2>Cosido despacio,<br>pensado para tu mesa</h2>
+  <svg class="sq" style="color:var(--leaf)" viewBox="0 0 70 10"><use href="#squig"/></svg>
+  <p class="lead">Mantelería, cocina, hogar y regalos, en telas que se limpian con un paño húmedo.</p>
+  <div class="arches">
+    <a href="#telas" data-cat="mesa"><div class="arch" style="background:var(--pink)"><img src="img/foto-servilleta.jpg" alt="Mesa puesta con servilleta" loading="lazy"></div><h3>Mantelería</h3><small>Manteles, servilletas, individuales</small></a>
+    <a href="#telas" data-cat="cocina"><div class="arch" style="background:var(--sand)"><img src="img/foto-bolsito.jpg" alt="Set de cocina con mandarinas" loading="lazy"></div><h3>Cocina</h3><small>Paños, yerberas, delantales</small></a>
+    <a href="#telas" data-cat="cocina"><div class="arch" style="background:#d9e3c8"><img src="img/foto-panera.jpg" alt="Bolsito panero" loading="lazy"></div><h3>Hogar</h3><small>Paneros y portaservilletas</small></a>
+    <a href="#regalos"><div class="arch" style="background:var(--pink)"><img src="img/foto-hortensias.jpg" alt="Accesorios con hortensias" loading="lazy"></div><h3>Regalos</h3><small>Kits, gift card e infantil</small></a>
+  </div>
+</section>
+
+<style>
+.picks{margin:0 14px;border-radius:24px;background:var(--g);display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px);align-items:center;padding:clamp(22px,3vw,36px)}
+.picks h2{font-size:clamp(34px,4vw,46px)}
+.picks p{color:#3f4f33;margin:0}
+.pk{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;background:var(--paper);border:0;border-radius:18px;padding:10px 10px 14px;text-align:center;color:var(--ink)}
+.pk:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 14px 28px rgba(50,70,30,.18)}.pk img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block}
+.pk b{display:block;font-family:Fraunces,serif;color:var(--wine);margin-top:10px}
+.pk small{color:var(--muted)}
+@media(max-width:760px){.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.picks>div:first-child{grid-column:1/-1}}
+</style>
+<section class="picks">
+  <div><h2>Telas favoritas</h2><svg class="sq" style="color:var(--wine);margin:10px 0" viewBox="0 0 70 10"><use href="#squig"/></svg><p>Las que más piden para poner la mesa linda.</p></div>
+  <button class="pk" data-fav="mandarinas"><img src="img/mandarinas.jpg" alt="" loading="lazy"><b>Mandarinas</b><small>Estampado</small></button>
+  <button class="pk" data-fav="hortensias-rosas"><img src="img/hortensias-rosas.jpg" alt="" loading="lazy"><b>Hortensias rosas</b><small>Estampado</small></button>
+  <button class="pk" data-fav="cuadros-rojo"><img src="img/cuadros-rojo.jpg" alt="" loading="lazy"><b>Cuadros rojo</b><small>Cuadros</small></button>
+</section>
+
+<style>
+.mq{overflow:hidden;padding:34px 0 6px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;gap:16px;width:max-content;animation:slide 60s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq img{width:130px;height:160px;object-fit:cover;border-radius:999px 999px 14px 14px;flex:none}
+</style>
+<div class="mq" aria-hidden="true"><div id="mqin"></div></div>
+
+<style>
+.cat h2{font-size:clamp(34px,4.4vw,48px)}
+.cathead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.info{font-size:15px;color:var(--muted);max-width:60ch;margin:8px 0 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{min-height:40px;padding:6px 18px;border-radius:30px;border:2px solid var(--sand);background:var(--paper);color:var(--ink);font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.search{min-height:44px;padding:8px 16px;border-radius:30px;border:2px solid var(--sand);background:#fff;color:var(--ink);font:16px Nunito,sans-serif;width:min(280px,100%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.tela{background:transparent;border:0;padding:0;display:flex;flex-direction:column;text-align:center;color:var(--ink)}
+.tela .ph{position:relative;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--sand);transition:transform .2s}
+.tela:hover .ph{transform:translateY(-4px)}
+.tela img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.tela:hover img{transform:scale(1.08)}.tela{animation:pop .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*45ms)}
+.tela .tx{padding:10px 4px 0}
+.tela strong{display:block;font-family:Fraunces,serif;font-size:17px;color:var(--wine);line-height:1.2}
+.plus{font-size:13px;color:var(--muted)}
+.badge{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);font-size:12px;padding:4px 12px;border-radius:20px;background:var(--paper);color:var(--wine);font-weight:700;white-space:nowrap}
+.badge.c{color:#9a6b00}.tela.off img{filter:saturate(.5) opacity(.85)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+</style>
+<section class="pad cat" id="telas">
+  <div class="cathead"><div><h2>Elegí tu tela</h2><p class="info">Gabardina acrílica premium: impermeable y con tratamiento antimanchas. Trabajamos con cantidades limitadas, así que la disponibilidad puede variar.</p></div>
+  <input class="search" id="q" type="search" placeholder="Buscar: hortensias, cuadros…" aria-label="Buscar tela"></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.gift{margin:0 14px;border-radius:24px;background:var(--terra);color:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,50px);align-items:center;padding:clamp(24px,4vw,48px);position:relative;overflow:hidden}
+.gift h2{color:var(--cream);font-size:clamp(36px,4.6vw,52px)}
+.gift p{margin:10px 0 0}
+.gc{aspect-ratio:1.6;max-width:380px;border-radius:18px;padding:22px;background:var(--cream);color:var(--wine);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 30px rgba(90,30,20,.25);transform:rotate(-4deg);position:relative}
+.gc b{font-family:Fraunces,serif;font-size:clamp(30px,4vw,40px);line-height:1}
+.gc span{align-self:flex-start;background:var(--wine);color:var(--cream);padding:6px 14px;border-radius:20px;font-weight:700;font-size:14px}
+.gc svg{position:absolute;right:14px;top:14px;width:60px;height:60px}
+.field{display:grid;gap:6px;margin:14px 0}
+.field label{font-size:14px;font-weight:600}
+.field input,.field select,.field textarea{min-height:44px;padding:10px 14px;border-radius:12px;border:2px solid var(--sand);background:#fff;color:var(--ink);font:16px Nunito,sans-serif;width:100%}
+.amts{display:flex;flex-wrap:wrap;gap:8px}
+.gift .chip{background:transparent;border-color:var(--cream);color:var(--cream)}
+.gift .chip[aria-pressed=true]{background:var(--cream);color:var(--terra)}
+.gift .field label{color:var(--cream)}.gift .field input{border-color:transparent}
+.row2{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.gift .btn.o{border-color:var(--cream);color:var(--cream)}
+@media(max-width:760px){.gift{grid-template-columns:1fr}.gc{margin:0 auto}}
+</style>
+<section class="gift" id="regalos">
+  <div>
+    <h2>Para regalar</h2><svg class="sq" style="color:var(--cream);margin:10px 0" viewBox="0 0 70 10"><use href="#squig"/></svg>
+    <div class="gc" aria-hidden="true"><svg viewBox="0 0 100 100" style="color:var(--terra)"><use href="#bloom"/></svg><b>Bello abril</b><span>Gift card</span></div>
+  </div>
+  <div>
+    <p>Regalá una gift card con el monto que quieras, o pedinos un kit armado con nuestros textiles.</p>
+    <div class="field"><label for="gAmt">Monto de la gift card</label><div class="amts" id="amts"></div><input id="gAmt" type="number" min="1000" step="500" inputmode="numeric" placeholder="Otro monto en $"></div>
+    <div class="field"><label for="gTo">Para quién es (opcional)</label><input id="gTo" type="text" maxlength="60" placeholder="Ej: Para mamá"></div>
+    <div class="row2"><button class="btn" id="addGift">Agregar gift card</button><button class="btn o" id="addKit">Quiero un kit</button></div>
+  </div>
+</section>
+
+<style>
+.ig{text-align:center}
+.ig h2{font-size:clamp(34px,4.4vw,48px)}
+.ig .lead{color:var(--muted);margin:0 0 26px}
+.ig .lead a{color:var(--wine);font-weight:700}
+.igg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.igp{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--sand);animation:pop .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*80ms)}
+.igp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.igp:hover img{transform:scale(1.08)}
+.igp::after{content:"Ver en Instagram";position:absolute;inset:auto 0 0;padding:26px 8px 10px;font-size:13px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(60,20,25,.75));opacity:0;transition:opacity .3s}
+.igp:hover::after{opacity:1}
+.igp .rl{position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center}
+.ig .row2{justify-content:center;margin-top:22px}
+@media(max-width:900px){.igg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="pad ig" id="instagram">
+  <h2>Desde nuestro Instagram</h2>
+  <svg class="sq" style="color:var(--leaf)" viewBox="0 0 70 10"><use href="#squig"/></svg>
+  <p class="lead">Mesas puestas, novedades y clientas felices en <a href="https://www.instagram.com/belloabril_textiles/" target="_blank" rel="noopener">@belloabril_textiles</a></p>
+  <div class="igg" id="igg"></div>
+  <div class="row2"><button class="btn o" id="igMore">Mostrar otros</button><a class="btn" href="https://www.instagram.com/belloabril_textiles/" target="_blank" rel="noopener">Seguinos</a></div>
+</section>
+
+<style>
+.juli{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,60px);align-items:center}
+.juli h2{font-size:clamp(36px,4.6vw,52px)}
+.juli p{max-width:56ch}
+.ph2{position:relative}
+.ph2 .arch{max-width:340px;margin:0 auto;border:8px solid var(--sand)}
+.ph2 svg{position:absolute}
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:baseline}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--must);color:var(--wine2);display:grid;place-items:center;font-weight:700;font-size:14px}
+.note2{font-family:Caveat,cursive;font-size:28px;color:var(--leaf);margin-top:18px}
+@media(max-width:760px){.juli{grid-template-columns:1fr}}
+</style>
+<section class="pad" id="juli"><div class="juli">
+  <div class="ph2">
+    <div class="arch"><img src="img/foto-panera.jpg" alt="Bolsito panero con pan sobre mantel celeste" loading="lazy"></div>
+    <svg class="swy" style="left:2%;bottom:0;width:60px;height:140px" aria-hidden="true" viewBox="0 0 60 140"><use href="#tulip"/></svg>
+    <svg class="spn" style="right:6%;top:4%;width:60px;height:60px" aria-hidden="true" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+  </div>
+  <div>
+    <h2>Hola, soy Juli</h2>
+    <svg class="sq" style="color:var(--leaf);margin:12px 0" viewBox="0 0 70 10"><use href="#squig"/></svg>
+    <p>Bello Abril es mi emprendimiento de textiles de mesa y hogar. Cada pieza se confecciona por encargue, con presupuestos personalizados y medidas a pedido.</p>
+    <ol class="steps"><li>Elegí una tela y el producto que querés.</li><li>Sumá todo lo que necesites al pedido.</li><li>Envialo por WhatsApp y te confirmo stock, precio y entrega.</li></ol>
+    <p class="note2">Una mesa más alegre ✿</p>
+  </div>
+</div></section>
+
+<style>
+footer{--sc:var(--wine);background:var(--wine);color:var(--cream);text-align:center;padding:50px 16px 36px;position:relative;margin-top:20px}
+footer::before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px;background:radial-gradient(circle at 15px 16px,var(--wine) 15px,transparent 15.5px) 0 0/30px 16px repeat-x}
+footer .logo{color:var(--cream)}
+footer .links2{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0}
+footer .links2 a{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:30px;border:2px solid var(--cream);text-decoration:none;font-weight:700}
+footer p{margin:6px 0;font-size:14px;opacity:.85}
+</style>
+<footer id="contacto">
+  <svg class="sq" style="color:var(--cream);margin:0 auto 12px" viewBox="0 0 70 10"><use href="#squig"/></svg>
+  <span class="logo">BELLO ABRIL TEXTILES</span>
+  <div class="links2"><a href="https://wa.me/5493425114151" target="_blank" rel="noopener">WhatsApp 342-5114151</a><a href="https://www.instagram.com/belloabril_textiles/" target="_blank" rel="noopener">@belloabril_textiles</a></div>
+  <p>Julia Colla · Presupuestos a medida y por encargue</p>
+  <p>© 2026 Bello Abril Textiles</p>
+</footer>
+</div>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgba(60,30,30,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--paper);z-index:50;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:var(--wine);color:var(--cream)}
+.dh h3{color:var(--cream);font-size:28px}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--cream);color:var(--wine);font-size:22px}
+.db{flex:1;overflow-y:auto;padding:10px 20px}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px dashed var(--sand);align-items:center}
+.it img,.it .gi{width:64px;height:64px;border-radius:32px 32px 10px 10px;object-fit:cover}
+.it .gi{background:var(--terra)}
+.it small{display:block;color:var(--muted);font-size:13px}
+.qty{display:flex;align-items:center;gap:4px;margin-top:6px}
+.qty button{width:32px;height:32px;border-radius:50%;border:1px solid var(--sand);background:#fff;color:var(--ink)}
+.rm{border:0;background:none;color:var(--wine);font-size:13px;text-decoration:underline;min-height:44px}
+.df{padding:12px 20px 18px;border-top:1px solid var(--sand)}
+.df .field{margin:8px 0}
+.note{font-size:14px;color:var(--muted);margin:6px 0 10px}
+.wa{width:100%;background:#2e8b57}.wa:hover{background:#226b43}
+.sheet{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%);opacity:0;pointer-events:none;z-index:60;width:min(820px,94vw);max-height:92vh;overflow-y:auto;background:var(--paper);border-radius:24px;box-shadow:0 30px 60px rgba(0,0,0,.3);transition:.25s;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sheet.on{opacity:1;transform:translate(-50%,-50%);pointer-events:auto}
+.sheet .ph{position:relative;padding:18px;background:var(--pink)}
+.sheet .ph img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;border-radius:999px 999px 16px 16px}
+.sheet .x{position:absolute;right:12px;top:12px}
+.sb{padding:24px}.sb h3{font-size:clamp(30px,4vw,40px)}
+.toast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,120px);opacity:0;background:var(--wine);color:var(--cream);padding:12px 22px;border-radius:30px;z-index:70;transition:transform .3s,opacity .3s;font-weight:700;white-space:nowrap}
+.toast.on{transform:translate(-50%,0);opacity:1}
+@media(max-width:640px){.sheet{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;transform:translateY(100%);border-radius:24px 24px 0 0}.sheet.on{transform:none}.sheet .ph img{min-height:0;aspect-ratio:3/2}}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Tu pedido">
+  <div class="dh"><h3>Tu pedido</h3><button class="x" data-close aria-label="Cerrar">×</button></div>
+  <div class="db" id="items"></div>
+  <div class="df">
+    <div class="field"><label for="cName">Tu nombre</label><input id="cName" autocomplete="name" placeholder="Nombre y apellido"></div>
+    <div class="field"><label for="cDel">Entrega</label><select id="cDel"><option>A coordinar</option><option>Retiro</option><option>Envío a domicilio</option></select></div>
+    <div class="field"><label for="cNote">Comentarios</label><textarea id="cNote" rows="2" placeholder="Fecha que lo necesitás, colores, dudas…"></textarea></div>
+    <p class="note" id="totalTxt"></p>
+    <button class="btn wa" id="send">Enviar pedido por WhatsApp</button>
+  </div>
+</aside>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sName">
+  <div class="ph"><img id="sImg" alt=""><button class="x" data-close aria-label="Cerrar">×</button></div>
+  <div class="sb">
+    <h3 id="sName"></h3><p class="note" id="sStock"></p>
+    <div class="field"><label for="sProd">Producto</label><select id="sProd"></select></div>
+    <div class="field" id="sizeF"><label for="sSize">Medida</label><select id="sSize"></select></div>
+    <div class="field" id="customF" hidden><label for="sCustom">Medida a pedido (largo × ancho, o diámetro)</label><input id="sCustom" placeholder="Ej: 1,60 × 3,20 m"></div>
+    <div class="field"><label for="sQty">Cantidad</label><input id="sQty" type="number" min="1" value="1" inputmode="numeric"></div>
+    <p class="note" id="sPrice"></p>
+    <button class="btn" id="sAdd" style="width:100%">Agregar al pedido</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<button class="cartbtn" id="openCart" aria-label="Abrir pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.5 12h-11z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ver pedido <b id="count" class="cnt">0</b></button>
+<a class="wafab" href="https://wa.me/5493425114151?text=%C2%A1Hola%20Juli!%20Quiero%20consultar%20por%20Bello%20Abril" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<script>
+{
+/* ======= DATOS EDITABLES =======
+   precio: null = "a confirmar". Para mostrar precio, poner un número (ej: 25000).
+   stock de telas: "ok" disponible · "consultar" · "sin" sin stock */
+const WA="5493425114151";
+const PRODUCTOS=[
+ {id:"mrect",n:"Mantel rectangular",cat:"mesa",medidas:["1,40 × 1,80 m","1,40 × 2,00 m","1,40 × 2,50 m","1,40 × 3,00 m"],precio:null},
+ {id:"mcuad",n:"Mantel cuadrado",cat:"mesa",medidas:["1,40 × 1,40 m","1,60 × 1,60 m"],precio:null},
+ {id:"mred",n:"Mantel redondo",cat:"mesa",medidas:["Ø 1,40 m","Ø 1,60 m","Ø 1,80 m"],precio:null},
+ {id:"moval",n:"Mantel ovalado",cat:"mesa",medidas:["1,40 × 2,00 m","1,40 × 2,50 m"],precio:null},
+ {id:"mxl",n:"Mantel XL a medida",cat:"mesa",medidas:[],precio:null,aMedida:true},
+ {id:"mmat",n:"Mantel matero (44 × 68 cm)",cat:"mesa",precio:null},
+ {id:"irect",n:"Individuales rectangulares",cat:"mesa",precio:null},
+ {id:"ired",n:"Individuales redondos",cat:"mesa",precio:null},
+ {id:"psit",n:"Platos de sitio con base de MDF",cat:"mesa",precio:null},
+ {id:"serv",n:"Servilletas de tela tusor (para combinar)",cat:"mesa",precio:null},
+ {id:"pserv",n:"Portaservilletas",cat:"mesa",precio:null},
+ {id:"panero",n:"Bolsito panero",cat:"cocina",precio:null},
+ {id:"panio",n:"Paño de cocina",cat:"cocina",precio:null},
+ {id:"yerb",n:"Yerbera y portamate",cat:"cocina",precio:null},
+ {id:"delan",n:"Delantal",cat:"cocina",precio:null}
+];
+const GRUPOS={est:"Estampados",lis:"Lisos símil lino",cua:"Cuadros",ray:"Rayas"};
+const T=(id,n,s,g="est")=>({id,n,s,g});
+const TELAS=[T("amalfi","Amalfi","sin"),T("hojas-verdes","Hojas verdes","sin"),T("cerezo-celeste","Cerezo de jardín celeste","ok"),T("mandarinas","Mandarinas","ok"),T("jardin-antiguo","Jardín antiguo","sin"),T("primavera-roja","Primavera roja","sin"),T("jardin-azul","Jardín azul","sin"),T("otono","Otoño","sin"),T("hojas-de-verano","Hojas de verano","ok"),T("eucalipto-azul","Eucalipto azul","ok"),T("silvestre","Silvestre","ok"),T("espiga-gris","Espiga gris","consultar"),T("ginkgo-gris","Ginkgo gris","consultar"),T("ginkgo-petroleo","Ginkgo verde petróleo","ok"),T("eucalipto","Eucalipto","ok"),T("magnolias","Magnolias","ok"),T("rose","Rose","consultar"),T("hortensias-rosas","Hortensias rosas","ok"),T("acuarela","Acuarela","ok"),T("cerezo-beige","Cerezo de jardín beige","sin"),T("hortensias-azules","Hortensias azules","ok"),T("granadas","Granadas","sin"),T("primaveral","Primaveral","sin"),T("naranjas","Naranjas","ok"),T("glicina-otonal","Glicina otoñal","ok"),
+T("lino-natural","Símil lino natural","sin","lis"),T("lino-verdelima","Símil lino verde lima","consultar","lis"),T("gris-perla","Gris perla","ok","lis"),T("lino-gris","Símil lino gris","ok","lis"),T("lino-beige","Símil lino beige","ok","lis"),T("lino-azul","Símil lino azul","ok","lis"),
+T("cuadros-verde","Cuadros verde claro","ok","cua"),T("cuadros-amarillo","Cuadros amarillo","ok","cua"),T("cuadros-celeste","Cuadros celeste","ok","cua"),T("cuadros-borgona","Cuadros borgoña","ok","cua"),T("cuadros-naranja","Cuadros naranja","ok","cua"),T("cuadros-rojo","Cuadros rojo","ok","cua"),T("cuadros-gris","Cuadros gris","ok","cua"),
+T("rayas-verde","Rayas verde","ok","ray"),T("rayas-oliva","Rayas verde oliva claro","ok","ray"),T("rayas-celeste-verde","Rayas celeste y verde seco","ok","ray"),T("rayas-amarillo","Rayas amarillo","ok","ray"),T("rayas-celeste","Rayas celeste","ok","ray"),T("rayas-borgona","Rayas borgoña","ok","ray")];
+const MONTOS=[10000,20000,30000,50000];
+/* =============================== */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>"$"+Number(n).toLocaleString("es-AR");
+let cart=[];try{cart=JSON.parse(localStorage.getItem("ba-cart")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("ba-cart",JSON.stringify(cart))}catch(e){}};
+// filtros
+let filt="all",onlyOk=false,q="";
+const chips=[["all","Todas"],...Object.entries(GRUPOS),["ok","Solo disponibles"]];
+$("#filters").innerHTML=chips.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k=="all"}">${l}</button>`).join("");
+$("#filters").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.f;
+ if(k=="ok"){onlyOk=!onlyOk;b.setAttribute("aria-pressed",onlyOk)}else{filt=k;document.querySelectorAll('.chip:not([data-f=ok])').forEach(c=>c.setAttribute("aria-pressed",c.dataset.f==k))}render()});
+$("#q").addEventListener("input",e=>{q=e.target.value.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu,"");render()});
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu,"");
+function render(){const L=TELAS.filter(t=>(filt=="all"||t.g==filt)&&(!onlyOk||t.s=="ok")&&(!q||norm(t.n+" "+GRUPOS[t.g]).includes(q)));
+ $("#grid").innerHTML=L.length?L.map((t,i)=>`<button style="--i:${i%15}" class="tela${t.s=="sin"?" off":""}" data-t="${t.id}" aria-label="${esc(t.n)}"><div class="ph"><img loading="lazy" src="img/${t.id}.jpg" alt="">${t.s=="sin"?'<span class="badge">Sin stock</span>':t.s=="consultar"?'<span class="badge c">Consultar</span>':""}</div><div class="tx"><strong>${esc(t.n)}</strong><span class="plus">${t.s=="sin"?"Consultar":"Elegir +"}</span></div></button>`).join(""):'<p class="empty">No encontramos telas con ese filtro.</p>'}
+render();
+// modal
+document.querySelectorAll("[data-fav]").forEach(b=>b.addEventListener("click",()=>openSheet(TELAS.find(t=>t.id==b.dataset.fav))));
+let cur=null,catPref=null;
+document.querySelectorAll("[data-cat]").forEach(a=>a.addEventListener("click",()=>{catPref=a.dataset.cat;toast(catPref=="mesa"?"Elegí una tela para tu mantelería":"Elegí una tela para cocina y hogar")}));
+$("#grid").addEventListener("click",e=>{const b=e.target.closest(".tela");if(b)openSheet(TELAS.find(t=>t.id==b.dataset.t))});
+function openSheet(t){cur=t;$("#sImg").src=`img/${t.id}.jpg`;$("#sImg").alt=t.n;$("#sName").textContent=t.n;
+ $("#sStock").textContent=t.s=="ok"?GRUPOS[t.g]+" · disponible":t.s=="consultar"?"Stock a consultar: lo confirmamos por WhatsApp.":"Sin stock por ahora: podés pedirla igual y te avisamos si vuelve.";
+ const P=catPref?[...PRODUCTOS.filter(p=>p.cat==catPref),...PRODUCTOS.filter(p=>p.cat!=catPref)]:PRODUCTOS;
+ $("#sProd").innerHTML=P.map(p=>`<option value="${p.id}">${esc(p.n)}</option>`).join("");$("#sQty").value=1;$("#sCustom").value="";
+ $("#sAdd").textContent=t.s=="sin"?"Consultar disponibilidad":"Agregar al pedido";syncProd();show("#sheet")}
+function syncProd(){const p=PRODUCTOS.find(x=>x.id==$("#sProd").value);const m=p.medidas||[];
+ $("#sizeF").hidden=!m.length;$("#sSize").innerHTML=m.map(x=>`<option>${x}</option>`).join("")+(m.length?"<option value='otra'>Otra medida</option>":"");
+ $("#customF").hidden=!(p.aMedida);$("#sPrice").textContent=p.precio?money(p.precio)+" c/u":"Precio a confirmar según medida y tela."}
+$("#sProd").addEventListener("change",syncProd);
+$("#sSize").addEventListener("change",()=>{$("#customF").hidden=$("#sSize").value!="otra"});
+$("#sAdd").addEventListener("click",()=>{const p=PRODUCTOS.find(x=>x.id==$("#sProd").value);let med="";
+ if(!$("#customF").hidden){med=$("#sCustom").value.trim();if(!med){$("#sCustom").focus();toast("Escribí la medida que necesitás");return}}else if(!$("#sizeF").hidden)med=$("#sSize").value;
+ const qty=Math.max(1,parseInt($("#sQty").value)||1);const key=[p.id,cur.id,med].join("|");const ex=cart.find(i=>i.key==key);
+ if(ex)ex.q+=qty;else cart.push({key,prod:p.n,tela:cur.n,img:cur.id,med,q:qty,precio:p.precio,stock:cur.s});
+ save();paint();hide();toast("Agregado al pedido ✓")});
+// gift
+let gAmt=null;$("#amts").innerHTML=MONTOS.map(m=>`<button class="chip" data-m="${m}" aria-pressed="false">${money(m)}</button>`).join("");
+$("#amts").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;gAmt=+b.dataset.m;$("#gAmt").value="";document.querySelectorAll("#amts .chip").forEach(c=>c.setAttribute("aria-pressed",c==b))});
+$("#gAmt").addEventListener("input",e=>{gAmt=+e.target.value||null;document.querySelectorAll("#amts .chip").forEach(c=>c.setAttribute("aria-pressed","false"))});
+$("#addGift").addEventListener("click",()=>{if(!gAmt||gAmt<1000){toast("Elegí o escribí un monto");return}const to=$("#gTo").value.trim();
+ cart.push({key:"gift|"+Date.now(),prod:"Gift card",tela:to?to:"",img:null,med:"",q:1,precio:gAmt,gift:true});save();paint();toast("Gift card agregada ✓")});
+$("#addKit").addEventListener("click",()=>{if(!cart.find(i=>i.key=="kit"))cart.push({key:"kit",prod:"Kit para regalo",tela:"A armar juntas",img:null,med:"",q:1,precio:null,gift:true});else cart.find(i=>i.key=="kit").q++;save();paint();toast("Kit agregado ✓")});
+// carrito
+function paint(){$("#count").textContent=cart.reduce((a,i)=>a+i.q,0);
+ $("#items").innerHTML=cart.length?cart.map((i,k)=>`<div class="it">${i.img?`<img src="img/${i.img}.jpg" alt="">`:'<div class="gi"></div>'}<div><b>${esc(i.prod)}</b><small>${esc([i.tela&&(i.gift?i.tela:"Tela "+i.tela),i.med,i.precio?money(i.precio)+" c/u":"precio a confirmar"].filter(Boolean).join(" · "))}${i.stock&&i.stock!="ok"?" · stock a confirmar":""}</small><div class="qty"><button data-d="${k}" aria-label="Restar">−</button><span>${i.q}</span><button data-i="${k}" aria-label="Sumar">+</button></div></div><button class="rm" data-r="${k}">Quitar</button></div>`).join(""):'<p class="empty">Tu pedido está vacío.<br>Elegí una tela para empezar ✂</p>';
+ const priced=cart.filter(i=>i.precio),tot=priced.reduce((a,i)=>a+i.precio*i.q,0),pend=cart.some(i=>!i.precio);
+ $("#totalTxt").textContent=!cart.length?"":(tot?"Subtotal: "+money(tot)+(pend?" + productos a presupuestar":""):"Juli te responde con el presupuesto y la disponibilidad.")}
+$("#items").addEventListener("click",e=>{const t=e.target,d=t.dataset;if(d.i)cart[+d.i].q++;else if(d.d){cart[+d.d].q--;if(cart[+d.d].q<1)cart.splice(+d.d,1)}else if(d.r)cart.splice(+d.r,1);else return;save();paint()});
+$("#send").addEventListener("click",()=>{if(!cart.length){toast("Agregá algo al pedido primero");return}
+ const lines=cart.map(i=>`• ${i.q} × ${i.prod}${i.tela?(i.gift?" ("+i.tela+")":" — tela "+i.tela):""}${i.med?" — "+i.med:""}${i.precio?" — "+money(i.precio):""}`);
+ const msg=`¡Hola Juli! Quiero hacer este pedido en Bello Abril:\n\n${lines.join("\n")}\n\nNombre: ${$("#cName").value.trim()||"-"}\nEntrega: ${$("#cDel").value}${$("#cNote").value.trim()?"\nComentarios: "+$("#cNote").value.trim():""}`;
+ const a=document.createElement("a");a.href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()});
+// abrir/cerrar
+let open=null;function show(s){open=$(s);open.classList.add("on");$("#scrim").classList.add("on");const f=open.querySelector("select,input,button");setTimeout(()=>f&&f.focus(),50)}
+function hide(){document.querySelectorAll(".drawer.on,.sheet.on").forEach(x=>x.classList.remove("on"));$("#scrim").classList.remove("on");open=null}
+$("#openCart").addEventListener("click",()=>show("#drawer"));$("#scrim").addEventListener("click",hide);
+document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",hide));
+document.addEventListener("keydown",e=>{if(e.key=="Escape")hide()});
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
+paint();
+}
+</script>
+<script>
+{
+const IG=[["DZhrlq8xRD4","p"],["Dak7K6lR7nv","p"],["Df8jZ1pxQyw","reel"],["DfFsy0jtdhm","reel"],["DeUqW31xIq4","reel"],["DePNj_jRBfL","reel"],["DdYvrZNxG76","reel"],["Dc_-AMCtitk","p"],["DcduMRGkW7s","p"],["DbrBG9oNYF4","reel"]];
+const box=document.getElementById("igg");
+function showIG(){const n=innerWidth<900?6:6,pick=[...IG].sort(()=>Math.random()-.5).slice(0,n);
+ box.innerHTML=pick.map(([c,k],i)=>`<a class="igp" style="--i:${i}" href="https://www.instagram.com/belloabril_textiles/${k}/${c}/" target="_blank" rel="noopener" aria-label="Ver posteo en Instagram"><img src="img/ig-${c}.jpg" alt="Posteo de Bello Abril" loading="lazy">${k=="reel"?'<span class="rl"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="#7b2d3b"/></svg></span>':""}</a>`).join("")}
+showIG();document.getElementById("igMore").addEventListener("click",showIG);
+}
+</script>
+<script>
+{
+const R=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// cinta de telas
+const ids=["mandarinas","hortensias-rosas","cuadros-rojo","magnolias","rayas-borgona","eucalipto-azul","naranjas","cuadros-verde","acuarela","hortensias-azules","rayas-amarillo","silvestre","ginkgo-petroleo","cuadros-amarillo"];
+document.getElementById("mqin").innerHTML=[...ids,...ids].map(i=>`<img src="img/${i}.jpg" alt="" loading="lazy">`).join("");
+// aparición al scrollear
+const targets=document.querySelectorAll(".intro h2,.intro .lead,.arches>a,.picks>*,.cathead,.filters,.gift>div,.juli>div,.ig h2,.ig .lead,footer>*");
+if(!R&&"IntersectionObserver" in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+ targets.forEach(t=>{const sib=[...t.parentElement.children].indexOf(t);t.style.setProperty("--d",(Math.min(sib,5)*.09)+"s");t.classList.add("rv");io.observe(t)});
+}
+// nav + parallax
+const nav=document.querySelector("nav"),px=[...document.querySelectorAll(".deco,.px")];let tk=false;
+function onS(){const y=scrollY;nav.classList.toggle("sc",y>20);if(!R)px.forEach((el,k)=>{const f=el.classList.contains("deco")?.08:.05*(k%3+1);el.style.translate=`0 ${(-y*f).toFixed(1)}px`});tk=false}
+addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+// golpecito al carrito
+const cb=document.getElementById("openCart"),cn=document.getElementById("count");let last=cn.textContent;
+new MutationObserver(()=>{if(+cn.textContent>+last){cb.classList.remove("b");void cb.offsetWidth;cb.classList.add("b")}last=cn.textContent}).observe(cn,{childList:true,characterData:true,subtree:true});
+}
+</script>
+</body>
+</html>
